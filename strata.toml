@@ -1,0 +1,21 @@
+# Game of Thrones — Ice & Fire Edition — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "Game of Thrones" in Strata's Your Themes library.
+
+[[themes]]
+id = "game-of-thrones"
+name = "Game of Thrones"
+background = "#160d0e"
+surface = "#0e090a"
+text = "#d4d8e0"
+accent = "#d9a441"
+danger = "#c93b3b"
+muted = "#2d2224"
+highlight = "#3a1a1f"
+border = "#2d2224"
+dim_text = "#7e7378"
+syntax_keyword = "#94639e"
+syntax_string = "#4c9678"
+syntax_constant = "#f0be59"
+syntax_type = "#6ec4d6"
+syntax_preprocessor = "#6ca8e6"

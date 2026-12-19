@@ -1,0 +1,55 @@
+/* Game of Thrones — Ice & Fire Edition — GTK 3 & GTK 4 Westeros Palette */
+@define-color background #160d0e;
+@define-color surface #0e090a;
+@define-color selection_crimson #3a1a1f;
+@define-color raised_surface #2d2224;
+@define-color foreground #d4d8e0;
+@define-color bright_foreground #f2f4f8;
+@define-color castle_stone #7e7378;
+@define-color crown_gold #d9a441;
+@define-color bright_gold #f0be59;
+@define-color glacial_blue #4d88c4;
+@define-color bright_blue #6ca8e6;
+@define-color ice_cyan #4ea3b5;
+@define-color bright_cyan #6ec4d6;
+@define-color royal_plum #94639e;
+@define-color dragonfire_crimson #c93b3b;
+@define-color bright_crimson #e85656;
+@define-color wildfire_emerald #4c9678;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@raised_surface, 0.85);
+@define-color card_bg_color @surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @crown_gold;
+@define-color accent_fg_color @background;
+@define-color accent_color @bright_gold;
+@define-color destructive_bg_color @dragonfire_crimson;
+@define-color destructive_fg_color @bright_foreground;
+@define-color success_bg_color @wildfire_emerald;
+@define-color success_fg_color @background;
+@define-color warning_bg_color @crown_gold;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @bright_crimson;
+@define-color error_fg_color @background;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection_crimson;
+@define-color theme_selected_fg_color @bright_foreground;
+@define-color insensitive_fg_color @castle_stone;
+@define-color borders alpha(@raised_surface, 0.85);

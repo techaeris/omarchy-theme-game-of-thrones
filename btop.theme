@@ -1,0 +1,97 @@
+# Game of Thrones — Ice & Fire Edition — btop Theme
+# Deep Blood-Crimson Charcoal (#160d0e), Obsidian Dragonglass (#0e090a),
+# Glacial Wall Blue (#6ca8e6), Crown Gold (#d9a441), and Dragonfire Crimson (#c93b3b).
+
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#160d0e"
+
+# Main text color
+theme[main_fg]="#d4d8e0"
+
+# Title color for boxes
+theme[title]="#f2f4f8"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#f0be59"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#3a1a1f"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f2f4f8"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#7e7378"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#d4d8e0"
+
+# Background color of the percentage meters
+theme[meter_bg]="#2d2224"
+
+# Misc colors for processes box
+theme[proc_misc]="#6ec4d6"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#6ca8e6"
+theme[mem_box]="#d9a441"
+theme[net_box]="#4ea3b5"
+theme[proc_box]="#c93b3b"
+
+# Box divider line and small boxes line color
+theme[div_line]="#2d2224"
+
+# Temperature graph color (Glacial Blue -> Crown Gold -> Dragonfire Crimson)
+theme[temp_start]="#6ca8e6"
+theme[temp_mid]="#d9a441"
+theme[temp_end]="#e85656"
+
+# CPU graph colors (Ice Cyan -> Glacial Wall Blue -> Crown Gold)
+theme[cpu_start]="#6ec4d6"
+theme[cpu_mid]="#4d88c4"
+theme[cpu_end]="#d9a441"
+
+# Mem/Disk free meter
+theme[free_start]="#4ea3b5"
+theme[free_mid]="#4c9678"
+theme[free_end]="#66b896"
+
+# Mem/Disk cached meter
+theme[cached_start]="#4ea3b5"
+theme[cached_mid]="#4d88c4"
+theme[cached_end]="#6ca8e6"
+
+# Mem/Disk available meter
+theme[available_start]="#6ca8e6"
+theme[available_mid]="#d9a441"
+theme[available_end]="#66b896"
+
+# Mem/Disk used meter (Crown Gold -> Dragonfire Crimson -> Bright Dragonfire)
+theme[used_start]="#d9a441"
+theme[used_mid]="#c93b3b"
+theme[used_end]="#e85656"
+
+# Download graph colors (Ice Cyan -> Glacial Blue -> Bright Wall Blue)
+theme[download_start]="#4ea3b5"
+theme[download_mid]="#4d88c4"
+theme[download_end]="#6ca8e6"
+
+# Upload graph colors (Royal Plum -> Crown Gold -> Dragonfire Crimson)
+theme[upload_start]="#94639e"
+theme[upload_mid]="#d9a441"
+theme[upload_end]="#e85656"
+
+# Process box color gradient
+theme[process_start]="#6ec4d6"
+theme[process_mid]="#d9a441"
+theme[process_end]="#c93b3b"
+
+# Graph gradient colors (Obsidian Dragonglass -> North Frost / Ice & Fire spectrum)
+theme[gradient_color_0]="#160d0e"
+theme[gradient_color_1]="#0e090a"
+theme[gradient_color_2]="#3a1a1f"
+theme[gradient_color_3]="#2d2224"
+theme[gradient_color_4]="#4d88c4"
+theme[gradient_color_5]="#6ca8e6"
+theme[gradient_color_6]="#d9a441"
+theme[gradient_color_7]="#e85656"

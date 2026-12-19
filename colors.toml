@@ -1,0 +1,77 @@
+# Game of Thrones — Ice & Fire Edition (`game-of-thrones`) — Omarchy 4.6+ Theme Palette
+# Built natively on Omarchy 4.6's colors.toml template engine • built by TECHAERIS
+# Deep Blood-Crimson, Grunge Charcoal & Great Houses of Westeros:
+# Surfaces: Deep Blood-Crimson Charcoal (#160d0e), Obsidian Dragonglass (#0e090a),
+#           Deep Lannister Crimson (#3a1a1f), Forged Ash-Steel (#2d2224)
+# Typography: Weathered Steel (#d4d8e0), North Frost (#f2f4f8), Castle Stone (#7e7378)
+# Great Houses: Dragonfire Crimson (#c93b3b / #e85656), Glacial Wall Blue (#4d88c4 / #6ca8e6),
+#               Crown Gold (#d9a441 / #f0be59), Ice Cyan (#4ea3b5 / #6ec4d6),
+#               Wildfire Emerald (#4c9678 / #66b896), Royal Plum (#94639e / #b37ebf)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#d9a441"
+accent_secondary = "#6ca8e6"
+icon_mark = "#d9a441"
+cursor = "#f2f4f8"
+selection = "#3a1a1f"
+selection_background = "#3a1a1f"
+selection_foreground = "#f2f4f8"
+muted = "#7e7378"
+
+# Boot Splash & Login Accents
+splash_accent = "#d9a441"
+splash_foreground = "#f2f4f8"
+
+# Backgrounds (Deep Blood-Crimson Charcoal, Obsidian Dragonglass & Forged Ash-Steel)
+background = "#160d0e"
+dark_surface = "#0e090a"
+dark_background = "#0e090a"
+darker_background = "#090506"
+lighter_background = "#2d2224"
+
+# Foregrounds (Weathered Steel, North Frost & Castle Stone)
+foreground = "#d4d8e0"
+dark_foreground = "#7e7378"
+light_foreground = "#e3e6ed"
+bright_foreground = "#f2f4f8"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Ice-to-Fire: Glacial Blue -> Crown Gold -> Dragonfire Crimson)
+hyprland_active_border = "rgba(6ca8e6ee) rgba(d9a441ee) rgba(c93b3bee) 45deg"
+hyprland_inactive_border = "rgba(2d2224cc)"
+
+# Semantic Colors (Great Houses of Westeros — WCAG contrast verified on #160d0e)
+red = "#c93b3b"
+green = "#4c9678"
+yellow = "#d9a441"
+orange = "#d97a38"
+blue = "#4d88c4"
+magenta = "#94639e"
+cyan = "#4ea3b5"
+brown = "#9a6c4e"
+
+bright_red = "#e85656"
+bright_green = "#66b896"
+bright_yellow = "#f0be59"
+bright_blue = "#6ca8e6"
+bright_magenta = "#b37ebf"
+bright_cyan = "#6ec4d6"
+
+# Standard 16-Color ANSI Palette
+color0 = "#160d0e"
+color1 = "#c93b3b"
+color2 = "#4c9678"
+color3 = "#d9a441"
+color4 = "#4d88c4"
+color5 = "#94639e"
+color6 = "#4ea3b5"
+color7 = "#d4d8e0"
+color8 = "#2d2224"
+color9 = "#e85656"
+color10 = "#66b896"
+color11 = "#f0be59"
+color12 = "#6ca8e6"
+color13 = "#b37ebf"
+color14 = "#6ec4d6"
+color15 = "#f2f4f8"

@@ -1,0 +1,127 @@
+# Game of Thrones — Ice & Fire Edition — Omarchy 4.6 Shell Theme
+# Deep Blood-Crimson Charcoal (#160d0e) & Obsidian Dragonglass (#0e090a) surfaces,
+# Weathered Steel (#d4d8e0) & North Frost (#f2f4f8) typography, Deep Lannister Crimson (#3a1a1f)
+# selection, Forged Ash-Steel (#2d2224) framing, and Ice-to-Fire accents (#6ca8e6 / #d9a441 / #c93b3b).
+
+[bar]
+background       = "#160d0e"
+background-alpha = 0.94
+text             = "#d4d8e0"
+active           = "#d9a441"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(6ca8e6ee) rgba(d9a441ee) rgba(c93b3bee) 45deg"
+active-border-foreground = "rgba(d9a441ee) rgba(6ca8e6dd) 45deg"
+
+[controls]
+normal-color        = "#d4d8e0"
+normal-fill-alpha   = 0.05
+normal-border       = "#2d2224"
+normal-border-width = 1
+normal-border-alpha = 0.72
+
+hover-cursor-color        = "#f2f4f8"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#6ca8e6"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.72
+
+focus-color        = "#d9a441"
+focus-fill-alpha   = 0.15
+focus-border       = "#d9a441"
+focus-border-width = 1
+focus-border-alpha = 0.85
+
+selected-color        = "#3a1a1f"
+selected-fill-alpha   = 0.82
+selected-border       = "#d9a441"
+selected-border-width = 1
+selected-border-alpha = 0.90
+
+pressed-fill-alpha   = 0.28
+selection-fill-alpha = 0.52
+
+[popups]
+background       = "#0e090a"
+background-alpha = 0.96
+text             = "#d4d8e0"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#0e090a"
+background-alpha = 0.97
+text             = "#f2f4f8"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#0e090a"
+background-alpha = 0.96
+text             = "#d4d8e0"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#d9a441"
+
+[launcher]
+background                = "#160d0e"
+background-alpha          = 0.96
+text                      = "#d4d8e0"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#090506"
+scrim-alpha               = 0.74
+selected-background       = "#3a1a1f"
+selected-background-alpha = 0.88
+selected-text             = "#f2f4f8"
+selected-border           = "#d9a441"
+selected-border-alpha     = 0.90
+
+[menu]
+background                = "#160d0e"
+background-alpha          = 0.96
+text                      = "#d4d8e0"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#090506"
+scrim-alpha               = 0.74
+selected-background       = "#3a1a1f"
+selected-background-alpha = 0.88
+selected-text             = "#f2f4f8"
+selected-border           = "#6ca8e6"
+selected-border-alpha     = 0.88
+
+[polkit]
+background       = "#0e090a"
+background-alpha = 0.98
+text             = "#d4d8e0"
+text-error       = "#e85656"
+border           = "hyprland.active-border"
+border-error     = "#c93b3b"
+border-alpha     = 1.0
+scrim            = "#090506"
+scrim-alpha      = 0.78
+accent           = "#d9a441"
+
+[lock]
+background       = "#160d0e"
+background-alpha = 0.92
+text             = "#f2f4f8"
+placeholder      = "#7e7378"
+text-error       = "#e85656"
+border           = "rgba(d9a441cc) rgba(c93b3bee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#c93b3b"
+border-alpha     = 1.0
+selection        = "#d9a441"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#d4d8e0"
+selected-border         = "#d9a441"
+selected-border-alpha   = 1.0
+unselected-border       = "#2d2224"
+unselected-border-alpha = 0.60

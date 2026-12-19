@@ -1,0 +1,13 @@
+/* Game of Thrones — Ice & Fire Edition — Waybar Palette */
+@define-color background #160d0e;
+@define-color surface #0e090a;
+@define-color foreground #d4d8e0;
+@define-color bright_foreground #f2f4f8;
+@define-color accent #d9a441;
+@define-color accent_secondary #6ca8e6;
+@define-color ice_cyan #6ec4d6;
+@define-color royal_plum #94639e;
+@define-color selection #3a1a1f;
+@define-color muted #7e7378;
+@define-color critical #c93b3b;
+@define-color border #2d2224;
