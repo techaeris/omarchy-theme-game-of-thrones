@@ -1,0 +1,87 @@
+# Game of Thrones — Ice & Fire Edition — btop Telemetry Theme
+# Base (#160D0E / #0E090A), Frame (#2D2224), Foreground (#D4D8E0),
+# Muted (#7E7378) -> Foreground (#D4D8E0) -> Accent (#D9A441 / #E85656) gradients.
+
+# Main background
+theme[main_bg]="#160D0E"
+
+# Main text color
+theme[main_fg]="#D4D8E0"
+
+# Title color for boxes
+theme[title]="#D4D8E0"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#D9A441"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#3A1A1F"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#F2F4F8"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#7E7378"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#D4D8E0"
+
+# Background color of the percentage meters
+theme[meter_bg]="#0E090A"
+
+# Misc colors for processes box including mini cpu graphs and details text
+theme[proc_misc]="#E85656"
+
+# CPU, Memory/Disk, Network, Proc box outline colors
+theme[cpu_box]="#2D2224"
+theme[mem_box]="#2D2224"
+theme[net_box]="#2D2224"
+theme[proc_box]="#2D2224"
+
+# Box divider line and small boxes line color
+theme[div_line]="#2D2224"
+
+# Temperature / GPU thermal graph colors
+theme[temp_start]="#7E7378"
+theme[temp_mid]="#D4D8E0"
+theme[temp_end]="#E85656"
+
+# CPU / GPU utilization graph colors
+theme[cpu_start]="#7E7378"
+theme[cpu_mid]="#D4D8E0"
+theme[cpu_end]="#D9A441"
+
+# Mem/Disk free meter
+theme[free_start]="#2D2224"
+theme[free_mid]="#7E7378"
+theme[free_end]="#D4D8E0"
+
+# Mem/Disk cached meter
+theme[cached_start]="#7E7378"
+theme[cached_mid]="#D4D8E0"
+theme[cached_end]="#D9A441"
+
+# Mem/Disk available meter
+theme[available_start]="#7E7378"
+theme[available_mid]="#D4D8E0"
+theme[available_end]="#D9A441"
+
+# Mem/Disk used meter
+theme[used_start]="#7E7378"
+theme[used_mid]="#D4D8E0"
+theme[used_end]="#E85656"
+
+# Download graph colors
+theme[download_start]="#7E7378"
+theme[download_mid]="#D4D8E0"
+theme[download_end]="#D9A441"
+
+# Upload graph colors
+theme[upload_start]="#7E7378"
+theme[upload_mid]="#D4D8E0"
+theme[upload_end]="#E85656"
+
+# Process box color gradient
+theme[process_start]="#7E7378"
+theme[process_mid]="#D4D8E0"
+theme[process_end]="#D9A441"

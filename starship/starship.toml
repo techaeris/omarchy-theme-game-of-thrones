@@ -1,0 +1,44 @@
+# Game of Thrones — Ice & Fire Edition — Starship Prompt
+# Minimal prompt mapped to the Game of Thrones — Ice & Fire Edition palette
+# Palette: Base (#160D0E) | Border (#2D2224) | Muted (#7E7378) |
+#          Foreground (#D4D8E0) | Accent (#D9A441) | Critical (#E85656)
+
+add_newline = true
+command_timeout = 200
+format = "$directory$git_branch$git_status$cmd_duration$character"
+
+[character]
+success_symbol = "[❯](bold #D9A441)"
+error_symbol = "[❯](dimmed #7E7378)"
+
+[directory]
+style = "#7E7378"
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold #7E7378"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+read_only = " 󰌾"
+read_only_style = "#E85656"
+
+[git_branch]
+format = "[$branch]($style) "
+style = "#D4D8E0"
+
+[git_status]
+format = '[$all_status$ahead_behind]($style)'
+style = "#D4D8E0"
+modified = "[●](#D9A441) "
+untracked = "[?](#D9A441) "
+deleted = "[×](#E85656) "
+conflicted = "[!](#E85656 bold) "
+staged = "[+](#D4D8E0) "
+renamed = "[»](#D4D8E0) "
+ahead = "[⇡${count}](#D4D8E0) "
+behind = "[⇣${count}](#7E7378) "
+diverged = "[⇕⇡${ahead_count}⇣${behind_count}](#D9A441) "
+up_to_date = ""
+stashed = ""
+
+[cmd_duration]
+min_time = 2_000
+format = "[$duration](#7E7378) "

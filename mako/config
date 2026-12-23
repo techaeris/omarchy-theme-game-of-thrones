@@ -1,0 +1,53 @@
+# Game of Thrones — Ice & Fire Edition — Mako Notification Theme
+# Surface (#0E090A), Base (#160D0E), Foreground (#D4D8E0),
+# Border (#2D2224), Muted (#7E7378), Accent (#D9A441 / #E85656)
+
+# Typography & Layout
+font=JetBrainsMono Nerd Font 10.5
+anchor=top-right
+layer=overlay
+width=360
+height=140
+margin=12
+padding=14,16
+max-visible=5
+sort=-time
+markup=1
+actions=1
+icons=1
+max-icon-size=40
+format=<b>%s</b>\n%b
+
+# Surface, Sharp Geometry & Primary Accent Border
+background-color=#0E090AEE
+text-color=#D4D8E0
+border-size=1
+border-color=#D9A441
+border-radius=0
+progress-color=over #D9A44144
+
+# Sensible Timeouts
+default-timeout=5000
+ignore-timeout=0
+
+[urgency=low]
+background-color=#0E090AE6
+text-color=#7E7378
+border-color=#2D2224
+border-size=1
+default-timeout=3500
+
+[urgency=normal]
+background-color=#0E090AEE
+text-color=#D4D8E0
+border-color=#D9A441
+border-size=1
+default-timeout=5000
+
+[urgency=high]
+background-color=#160D0EF5
+text-color=#D4D8E0
+border-color=#E85656
+border-size=3
+default-timeout=0
+ignore-timeout=1
